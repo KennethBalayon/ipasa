@@ -1,0 +1,452 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(110, 108, 108, 0.7)), url("gif2.gif");
+    background-position: center;
+    background-size: cover;
+    padding-left: 8%;
+    padding-right: 8%;
+    box-sizing: border-box;
+}
+
+.navbar {
+    height: 12%;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 150px;
+    cursor: pointer;
+}
+
+.menu-icon {
+    width: 30px;
+    cursor: pointer;
+    margin-left: 40px;
+    display: none; /* Hide on large screens */
+}
+
+nav {
+    flex: 1;
+    text-align: right;
+}
+
+nav ul {
+    list-style: none;
+    display: flex; /* Use flexbox for horizontal alignment */
+    justify-content: flex-end; /* Align to the right */
+    gap: 180px; /* Use gap instead of large margins */
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 13px;
+}
+
+.row {
+    display: flex;
+    height: 88%;
+    align-items: center;
+}
+
+.col {
+    flex-basis: 50%;
+}
+
+.col h1 {
+    color: #a9da8c;
+    font-size: 120px;
+    animation: fadeInLeft 1.5s ease;
+    font-weight: bolder;
+}
+
+.col h2 {
+    color: #cec46a;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 60px;
+}
+.col h3 {
+    color: #fff;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 30px;
+}
+
+.card {
+    width: 240px;
+    height: 220px;
+    display: inline-block;
+    border-radius: 50px;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin: 20px 15px;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.5s;
+    background-blend-mode: linear-gradient(rgba(0, 0, 0, 0.7), rgba(110, 108, 108, 0.7));
+}
+.card1 {
+    background-image: url(c6.jpg);
+}
+.card2 {
+    background-image: url(c11-modified.jpg);
+}
+.card3 {
+    background-image: url(c8.png);
+}
+.card4 {
+    background-image: url(c9.jpg);
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+h5 {
+    color: #fff;
+    text-shadow: 0 0 5px #999;
+}
+
+@keyframes fadeInLeft {
+    from {
+        transform: translate(-100%);
+    }
+    to {
+        opacity: 1;
+    }
+}
+@keyframes fadeInRight {
+    from {
+        transform: translate(-100%);
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.home {
+    background-image: url("ROSE1.jpg");
+    background-color: gray;
+    background-blend-mode: multiply;
+    background-position: right;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+.home-content {
+    max-width: 600px;
+    margin-right: 10%;
+}
+.home-content h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 120px;
+    font-weight: 700;
+    color: rgb(184, 36, 36);
+    text-shadow: 0 0 15px rgb(61, 57, 57);
+    animation: fadeInRight 1.5s ease;
+}
+.home-content p {
+    font-size: 16px;
+    color: white;
+}
+
+.home2 {
+    background-image: url("TULIPS.jpg");
+    background-color: gray;
+    background-blend-mode: multiply;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+.home-content2 {
+    max-width: 600px;
+    align-items: right;
+}
+.home-content2 h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 120px;
+    font-weight: 700;
+    color: rgb(209, 138, 194);
+    text-shadow: 0 0 15px rgb(57, 50, 50);
+    animation: fadeInLeft 3s ease;
+}
+.home-content2 p {
+    font-size: 16px;
+    color: rgb(248, 248, 248);
+}
+.home3 {
+    background-image: url("DANDELIONS.jpg");
+    background-color: gray;
+    background-blend-mode: multiply;
+    background-position: right;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+.home-content3 {
+    max-width: 600px;
+    margin-right: 10%;
+}
+.home-content3 h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 120px;
+    font-weight: 700;
+    color: rgb(236, 235, 227);
+    text-shadow: 0 0 15px rgb(61, 57, 57);
+    animation: fadeInRight 5s ease;
+}
+.home-content3 p {
+    font-size: 16px;
+    color: white;
+}
+.home4 {
+    background-image: url("SUNFLOWER.jpg");
+    background-color: gray;
+    background-blend-mode: multiply;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+.home-content4 {
+    max-width: 600px;
+    align-items: right;
+}
+.home-content4 h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 120px;
+    font-weight: 700;
+    color: rgb(202, 202, 33);
+    text-shadow: 0 0 15px rgb(57, 50, 50);
+    animation: fadeInLeft 7s ease;
+}
+.home-content4 p {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+footer {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    background: #121315;
+}
+footer ul {
+    list-style: none;
+}
+footer p {
+    color: #fff;
+    max-width: 25em;
+    font-size: 0.9em;
+    line-height: 23px;
+}
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+footer .container3 {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2em;
+}
+.footer .container3 {
+    display: flex;
+    justify-content: space-between;
+    gap: 2em;
+}
+.brand {
+    display: block;
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 1em;
+}
+.media-icons li,
+.services-icons li {
+    display: inline-block;
+    margin: 0.5em 0.5em 0.5em 0;
+}
+.media-icons a {
+    font-size: 1.1em;
+    width: 2em;
+    height: 2em;
+    border: 1px #fff solid;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+.media-icons a:hover {
+    background: #fff;
+    color: #111;
+}
+.services-icons a {
+    font-size: 1.6em;
+}
+.services-icons a:hover {
+    color: #94fbab;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid rgba(92, 235, 123, 0.36);
+    padding: 2em;
+}
+.footer .menu {
+    margin-bottom: 1em;
+}
+.footer .menu li {
+    display: inline-block;
+    margin: 0 0.7em 0.7em 0;
+    text-align: center;
+}
+.footer .menu a {
+    transition: 0.3s;
+    font-weight: 600;
+}
+.footer .menu a:hover {
+    color: #94fbab;
+}
+.input-wrap {
+    margin: 1em 0;
+    display: flex;
+}
+.input-wrap input {
+    padding: 0.5em;
+    border: none;
+    background: #20232a;
+    color: #ccc;
+}
+.input-wrap input:focus {
+    outline: none;
+}
+.input-wrap button {
+    padding: 0.8em;
+    background: #94fbab;
+    border: none;
+    color: #217634;
+    transition: 0.3s;
+}
+.input-wrap button:hover {
+    background: #fff;
+    color: #111;
+}
+
+/* Base styles for a responsive design */
+body {
+    overflow-x: hidden; /* Prevents horizontal scrolling */
+}
+
+/* Small lines of code for responsiveness */
+@media screen and (max-width: 900px) {
+    /* Main container and layout adjustments */
+    .container {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+    .row {
+        flex-direction: column;
+        height: auto;
+        padding-top: 50px;
+    }
+    .col {
+        flex-basis: auto;
+    }
+    .col h1 {
+        font-size: 80px;
+    }
+    .col h2 {
+        font-size: 40px;
+    }
+    .col h3 {
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        height: auto;
+        padding: 10px 0;
+    }
+    .logo {
+        width: 120px;
+    }
+    nav {
+        flex-basis: 100%;
+        text-align: center;
+        margin-top: 15px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+    }
+    nav ul li {
+        margin: 0;
+    }
+    
+    /* Card layout adjustments */
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px;
+    }
+    .card {
+        width: 180px;
+        height: 160px;
+        margin: 10px;
+    }
+
+    /* Section adjustments for poems */
+    .home, .home2, .home3, .home4 {
+        height: auto;
+        padding: 50px 5%;
+        flex-direction: column;
+        text-align: center;
+    }
+    .home-content, .home-content2, .home-content3, .home-content4 {
+        margin: 0;
+        max-width: 100%;
+    }
+    .home-content h1, .home-content2 h1, .home-content3 h1, .home-content4 h1 {
+        font-size: 60px;
+    }
+    
+    /* Footer adjustments */
+    .footer .container3 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2em;
+    }
+    .footer p {
+        max-width: 100%;
+    }
+    .input-wrap {
+        justify-content: center;
+    }
+    .mekk {
+        text-align: center;
+    }
+}
